@@ -9,6 +9,7 @@
 - 🎓 한국폴리텍대학 인천캠퍼스 AI융합소프트웨어과 (2027.02 졸업 예정, 학점 4.2 / 4.5)
 - 💡 관심 분야: Java·Spring 웹 개발, 데이터 분석, AI를 활용한 업무 자동화
 - 🌏 미국 Fairleigh Dickinson University 어학연수 (1년)
+- 📜 자격증: 정보처리산업기사 · 사무자동화산업기사 · SQLD · ADsP · 네트워크관리사 · 리눅스마스터 · AI-POT
 - 🌱 요즘 하는 일: AI 도구 사용 현황 데이터 분석
 
 <br>
@@ -38,16 +39,6 @@
 | [🤖 AI 사용 현황과 영향 분석](https://github.com/vizmap55/ai_usage_and_impact) | 학생과 직장인의 AI 도구 사용이 생산성과 만족도에 주는 영향 분석 (진행 중) | Python |
 
 <br>
-
-## 📜 Certifications
-
-- 정보처리산업기사
-- 사무자동화산업기사
-- SQLD (SQL 개발자)
-- ADsP (데이터분석 준전문가)
-- 네트워크관리사
-- 리눅스마스터
-- AI-POT
 
 ## 🏆 Awards
 
