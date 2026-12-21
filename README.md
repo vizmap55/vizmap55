@@ -36,7 +36,6 @@
 | [📋 Attendance Manager](https://github.com/vizmap55/attendance_manager) | 콘솔 화면과 Windows 창 화면이 같은 업무 로직을 함께 쓰는 학생 출석 관리 프로그램 | C# · .NET · WinForms |
 | [📝 영어 단어 퀴즈](https://github.com/vizmap55/english_word_quiz) | 랜덤 출제, 자동 채점, 틀린 단어만 다시 내 주는 오답 노트 | Python · Flask |
 | [🤖 AI 사용 현황과 영향 분석](https://github.com/vizmap55/ai_usage_and_impact) | 학생과 직장인의 AI 도구 사용이 생산성과 만족도에 주는 영향 분석 (진행 중) | Python |
-| 🏢 자산관리 시스템 고도화 | 기존 PHP 자산관리 시스템을 전자정부프레임워크(Spring)로 고도화 | Java · Spring · 전자정부프레임워크 |
 
 <br>
 
