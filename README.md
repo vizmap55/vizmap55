@@ -61,6 +61,4 @@
 
 ## 📫 Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-vizmap55-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vizmap55)
-<!-- 이메일을 넣으려면 아래 줄 앞뒤의 주석 표시를 지우고 주소를 바꾸세요 -->
-<!-- [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:이메일주소) -->
+[![Email](https://img.shields.io/badge/Email-vizmap55@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vizmap55@gmail.com)
